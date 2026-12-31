@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #090979,
+        #020024,
+        #5b247a
+    );
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.card {
+    text-align: center;
+    padding: 50px 25px;
+    border: 2px solid gold;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.3);
+    color: white;
+}
+
+.stars {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+h1 {
+    font-size: 42px;
+    color: gold;
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: 65px;
+    color: #ffdf00;
+    text-shadow: 0 0 20px gold;
+    margin: 15px 0;
+}
+
+.message {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px 0;
+    color: #ffffff;
+}
+
+.line {
+    height: 2px;
+    width: 60%;
+    background: gold;
+    margin: 25px auto;
+}
+
+h3 {
+    font-size: 20px;
+    color: white;
+}
+
+.name {
+    font-size: 38px;
+    color: #ffcc00;
+    margin: 15px 0;
+}
+
+.footer {
+    font-size: 15px;
+    margin-top: 20px;
+    color: #ddd;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 48px;
+    }
+
+    .name {
+        font-size: 30px;
+    }
+
+    .card {
+        padding: 35px 15px;
+    }
+}
